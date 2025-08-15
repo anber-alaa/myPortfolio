@@ -1,7 +1,7 @@
 # 💼 My Portfolio
 
 Welcome! 👋  
-This is my **personal portfolio website** built with **React** and enhanced with smooth animations powered by **GSAP**.  
+This is my **Portfolio website** built with **React** and enhanced with smooth animations powered by **GSAP**.  
 It showcases my skills, projects, and ways to get in touch — all in a modern, responsive, and engaging design.
 
 ---
